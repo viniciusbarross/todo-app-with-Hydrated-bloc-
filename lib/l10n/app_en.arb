@@ -1,0 +1,248 @@
+{
+  "@@locale": "en",
+  "appTitle": "Todo App",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "myTasks": "My Tasks",
+  "@myTasks": {
+    "description": "Title for the main tasks screen"
+  },
+  "newTask": "New Task",
+  "@newTask": {
+    "description": "Button text to create a new task"
+  },
+  "addTask": "Add Task",
+  "@addTask": {
+    "description": "Title for add task screen"
+  },
+  "editTask": "Edit Task",
+  "@editTask": {
+    "description": "Title for edit task screen"
+  },
+  "title": "Title",
+  "@title": {
+    "description": "Label for task title field"
+  },
+  "titleRequired": "Title is required",
+  "@titleRequired": {
+    "description": "Validation message for empty title"
+  },
+  "titleMaxLength": "Title must be at most 100 characters",
+  "@titleMaxLength": {
+    "description": "Validation message for title too long"
+  },
+  "description": "Description",
+  "@description": {
+    "description": "Label for task description field"
+  },
+  "descriptionHint": "Enter a detailed description (optional)",
+  "@descriptionHint": {
+    "description": "Hint text for description field"
+  },
+  "descriptionMaxLength": "Description must be at most 500 characters",
+  "@descriptionMaxLength": {
+    "description": "Validation message for description too long"
+  },
+  "priority": "Priority",
+  "@priority": {
+    "description": "Label for priority selection"
+  },
+  "priorityLow": "Low",
+  "@priorityLow": {
+    "description": "Low priority option"
+  },
+  "priorityMedium": "Medium",
+  "@priorityMedium": {
+    "description": "Medium priority option"
+  },
+  "priorityHigh": "High",
+  "@priorityHigh": {
+    "description": "High priority option"
+  },
+  "priorityCritical": "Critical",
+  "@priorityCritical": {
+    "description": "Critical priority option"
+  },
+  "dueDate": "Due Date",
+  "@dueDate": {
+    "description": "Label for due date selection"
+  },
+  "selectDate": "Select date (optional)",
+  "@selectDate": {
+    "description": "Hint text for date selection"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "create": "Create",
+  "@create": {
+    "description": "Create button text"
+  },
+  "update": "Update",
+  "@update": {
+    "description": "Update button text"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  "markCompleted": "Mark Completed",
+  "@markCompleted": {
+    "description": "Mark task as completed"
+  },
+  "markPending": "Mark Pending",
+  "@markPending": {
+    "description": "Mark task as pending"
+  },
+  "confirmDelete": "Confirm Deletion",
+  "@confirmDelete": {
+    "description": "Title for delete confirmation dialog"
+  },
+  "confirmDeleteMessage": "Do you really want to delete the task \"{taskTitle}\"?",
+  "@confirmDeleteMessage": {
+    "description": "Message for delete confirmation dialog",
+    "placeholders": {
+      "taskTitle": {
+        "type": "String",
+        "example": "Buy groceries"
+      }
+    }
+  },
+  "taskAddedSuccess": "TaskEntity added successfully",
+  "@taskAddedSuccess": {
+    "description": "Success message when task is added"
+  },
+  "taskUpdatedSuccess": "TaskEntity updated successfully",
+  "@taskUpdatedSuccess": {
+    "description": "Success message when task is updated"
+  },
+  "taskDeletedSuccess": "TaskEntity removed successfully",
+  "@taskDeletedSuccess": {
+    "description": "Success message when task is deleted"
+  },
+  "taskMarkedCompleted": "TaskEntity marked as completed",
+  "@taskMarkedCompleted": {
+    "description": "Success message when task is marked as completed"
+  },
+  "taskMarkedPending": "TaskEntity marked as pending",
+  "@taskMarkedPending": {
+    "description": "Success message when task is marked as pending"
+  },
+  "searchTasks": "Search tasks...",
+  "@searchTasks": {
+    "description": "Hint text for search field"
+  },
+  "sortByPriority": "Sort by Priority",
+  "@sortByPriority": {
+    "description": "Menu option to sort by priority"
+  },
+  "sortByDate": "Sort by Date",
+  "@sortByDate": {
+    "description": "Menu option to sort by date"
+  },
+  "clearFilters": "Clear Filters",
+  "@clearFilters": {
+    "description": "Menu option to clear all filters"
+  },
+  "all": "All",
+  "@all": {
+    "description": "Filter option to show all tasks"
+  },
+  "pending": "Pending",
+  "@pending": {
+    "description": "Filter option to show pending tasks"
+  },
+  "completed": "Completed",
+  "@completed": {
+    "description": "Filter option to show completed tasks"
+  },
+  "today": "Today",
+  "@today": {
+    "description": "Filter option to show tasks due today"
+  },
+  "overdue": "Overdue",
+  "@overdue": {
+    "description": "Filter option to show overdue tasks"
+  },
+  "noTasksFound": "No tasks found",
+  "@noTasksFound": {
+    "description": "Message when no tasks match filters"
+  },
+  "noTasksYet": "No tasks yet",
+  "@noTasksYet": {
+    "description": "Message when there are no tasks at all"
+  },
+  "noTasksFoundDescription": "We couldn't find any tasks that match the applied filters. Try adjusting the filters or clearing all.",
+  "@noTasksFoundDescription": {
+    "description": "Description when no tasks match filters"
+  },
+  "noTasksYetDescription": "Start by creating your first task! Tap the \"New Task\" button to begin organizing your activities.",
+  "@noTasksYetDescription": {
+    "description": "Description when there are no tasks at all"
+  },
+  "tip": "Tip: Use the + button to create your first task",
+  "@tip": {
+    "description": "Tip message for empty state"
+  },
+  "createdOn": "Created on {date}",
+  "@createdOn": {
+    "description": "Text showing when task was created",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "01/15/2024"
+      }
+    }
+  },
+  "dueOn": "Due on {date}",
+  "@dueOn": {
+    "description": "Text showing when task is due",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "01/15/2024"
+      }
+    }
+  },
+  "completedOn": "Completed on {date}",
+  "@completedOn": {
+    "description": "Text showing when task was completed",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "01/15/2024"
+      }
+    }
+  },
+  "overdueTask": "Overdue Task",
+  "@overdueTask": {
+    "description": "Label for overdue tasks"
+  },
+  "dueToday": "Due Today",
+  "@dueToday": {
+    "description": "Label for tasks due today"
+  },
+  "taskInformation": "TaskEntity Information",
+  "@taskInformation": {
+    "description": "Title for task information section"
+  },
+  "status": "Status",
+  "@status": {
+    "description": "Label for task status"
+  },
+  "errorLoadingTasks": "Error loading tasks",
+  "@errorLoadingTasks": {
+    "description": "Error message when tasks fail to load"
+  },
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Button text to retry an operation"
+  }
+}
+
